@@ -1,0 +1,174 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<title>Mohamed Salah | Data Analyst Portfolio</title>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+body { background: #0f172a; color: #e5e7eb; }
+
+/* Sidebar */
+#sidebar {
+position: fixed;
+width: 220px;
+height: 100%;
+background: #020617;
+display: flex;
+align-items: center;
+justify-content: center;
+top: 0;
+}
+#sidebar ul { list-style: none; padding-left: 0; }
+#sidebar ul li { margin: 20px 0; display: flex; align-items: center; }
+#sidebar ul li a { color: #94a3b8; text-decoration: none; font-size: 18px; display: flex; align-items: center; transition: 0.3s; }
+#sidebar ul li a svg { width: 20px; height: 20px; margin-right: 10px; fill: #94a3b8; transition: 0.3s; }
+
+/* Active Section */
+#sidebar ul li a.active { color: #a855f7; font-weight: bold; }
+#sidebar ul li a.active svg { fill: #a855f7; filter: drop-shadow(0 0 5px #a855f7); }
+
+/* Main */
+#wrapper { margin-left: 220px; }
+
+/* Sections */
+section { padding: 80px 40px; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; }
+
+/* Intro Fullscreen */
+#intro { background: linear-gradient(135deg, #020617, #0f172a); height: 100vh; text-align: left; }
+#intro h1 { font-size: 50px; color: #22c55e; margin-bottom: 20px; }
+#intro p { max-width: 600px; line-height: 1.6; }
+
+/* Buttons */
+.button { display: inline-block; margin-top: 20px; padding: 12px 25px; background: #22c55e; color: #000; text-decoration: none; border-radius: 8px; transition: 0.3s; }
+.button:hover { background: #a855f7; color: #fff; box-shadow: 0 0 20px #a855f7; transform: scale(1.05); }
+
+/* Projects */
+#one { background: #020617; }
+.project { display: flex; align-items: center; margin-bottom: 40px; background: #0f172a; border-radius: 12px; overflow: hidden; transition: 0.3s; }
+.project:hover { transform: translateY(-10px); box-shadow: 0 0 20px #a855f7; background-color: #a855f7; color: #fff; }
+.project img { width: 300px; height: 200px; object-fit: cover; }
+.project-content { padding: 20px; }
+
+/* Skills */
+#two { background: #0f172a; }
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.skill { background: #020617; padding: 20px; border-radius: 10px; transition: 0.3s; }
+.skill:hover { background-color: #a855f7; color: #fff; box-shadow: 0 0 20px #a855f7; transform: scale(1.05); }
+
+/* Contact */
+#three { background: #020617; }
+.contact a {
+  color: #22c55e;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.contact a:hover { color: #fff; text-shadow: 0 0 10px #a855f7; }
+
+/* Footer */
+footer { text-align: center; padding: 20px; background: #020617; color: #94a3b8; }
+
+/* Responsive */
+@media(max-width:768px){
+  #sidebar{ display:none; }
+  #wrapper{ margin-left:0; }
+  .project{ flex-direction:column; }
+  .project img{ width:100%; }
+}
+
+/* Purple Click Effect */
+a:active, .button:active, .project:active, .skill:active {
+    background-color: #a855f7 !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 20px #a855f7;
+    transform: scale(0.97);
+}
+a, .button, .project, .skill { transition: all 0.2s ease; }
+a:active { text-shadow: 0 0 10px #a855f7; }
+*:active { outline: none; box-shadow: 0 0 10px #a855f7; }
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div id="sidebar">
+<ul>
+<li><a href="#intro" class="menu-link">
+<svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>Home</a></li>
+<li><a href="#two" class="menu-link">
+<svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4S14.21 4 12 4 8 5.79 8 8s1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>Skills</a></li>
+<li><a href="#one" class="menu-link">
+<svg viewBox="0 0 24 24"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8v-10h-8v10zm0-18v6h8V3h-8z"/></svg>Projects</a></li>
+<li><a href="#three" class="menu-link">
+<svg viewBox="0 0 24 24"><path d="M21 8V7l-3 2-2-2-3 2v1l3-2 2 2 3-2zm-9 4c-1.1 0-2 .9-2 2 0 .66.34 1.24.86 1.59L12 18l.14-2.41c.52-.35.86-.93.86-1.59 0-1.1-.9-2-2-2z"/></svg>Contact</a></li>
+</ul>
+</div>
+
+<div id="wrapper">
+
+<section id="intro">
+<h1>Mohamed Salah</h1>
+<p>Junior Data Analyst specialized in Excel, SQL, and Power BI. I transform raw data into actionable insights and dashboards.</p>
+<a href="#two" class="button">View My Skills</a>
+</section>
+
+<section id="two">
+<h2>My Skills</h2>
+<div class="skills">
+<div class="skill"><h3>Excel</h3><p>Data cleaning & analysis</p></div>
+<div class="skill"><h3>SQL</h3><p>Queries & databases</p></div>
+<div class="skill"><h3>Power BI</h3><p>Dashboards & KPIs</p></div>
+<div class="skill"><h3>Visualization</h3><p>Charts & insights</p></div>
+<div class="skill"><h3>Data Cleaning</h3><p>Prepare datasets</p></div>
+<div class="skill"><h3>Analysis</h3><p>Business insights</p></div>
+</div>
+</section>
+
+<section id="one">
+<h2>Projects</h2>
+<div class="project"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71"><div class="project-content"><h3>Excel Sales Analysis</h3><p>Data cleaning, pivot tables, and sales trend analysis.</p><a href="#" class="button">View Project</a></div></div>
+<div class="project"><img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c"><div class="project-content"><h3>SQL E-commerce Analysis</h3><p>Advanced SQL queries, joins, and business insights.</p><a href="#" class="button">View Project</a></div></div>
+<div class="project"><img src="https://images.unsplash.com/photo-1553877522-43269d4ea984"><div class="project-content"><h3>Power BI Dashboard</h3><p>Interactive dashboards with KPIs and performance tracking.</p><a href="#" class="button">View Project</a></div></div>
+</section>
+
+<section id="three">
+<h2>Contact Me</h2>
+<div class="contact">
+  <p>Email: <a href="mailto:mohamedsalah4755@gmail.com">mohamedsalah4755@gmail.com</a></p>
+  <p>Phone: <a href="tel:+201027985344">01027985344</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/mohamed-salah-99276b341/#:~:text=www.linkedin.com/in/mohamed%2Dsalah%2D99276b341" target="_blank">linkedin.com/in/mohamed-salah</a></p>
+  <p>Location: Cairo, Egypt</p>
+</div>
+</section>
+
+</div>
+
+<footer><p>© 2026 Mohamed Salah | Data Analyst</p></footer>
+
+<script>
+// Active Menu Highlight
+const sections = document.querySelectorAll("section");
+const menuLinks = document.querySelectorAll(".menu-link");
+window.addEventListener("scroll", () => {
+  let current = "";
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 150;
+    if(pageYOffset >= sectionTop) current = section.getAttribute("id");
+  });
+  menuLinks.forEach(link => { link.classList.remove("active");
+    if(link.getAttribute("href") === "#" + current) link.classList.add("active");
+  });
+});
+
+// Scroll to Home on load
+window.addEventListener("load", () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+</script>
+
+</body>
+</html>

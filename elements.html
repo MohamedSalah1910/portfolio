@@ -1,0 +1,312 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<title>Mohamed Salah | Data Analyst Portfolio</title>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* Reset */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+background: #0f172a;
+color: #e5e7eb;
+}
+
+/* Sidebar */
+#sidebar {
+position: fixed;
+width: 220px;
+height: 100%;
+background: #020617;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+#sidebar ul {
+list-style: none;
+}
+
+#sidebar ul li {
+margin: 20px 0;
+}
+
+#sidebar ul li a {
+color: #94a3b8;
+text-decoration: none;
+font-size: 18px;
+transition: 0.3s;
+}
+
+#sidebar ul li a:hover {
+color: #22c55e;
+}
+
+/* Main */
+#wrapper {
+margin-left: 220px;
+}
+
+/* Sections */
+section {
+padding: 80px 40px;
+}
+
+/* Intro */
+#intro {
+height: 100vh;
+display: flex;
+align-items: center;
+background: linear-gradient(135deg, #020617, #0f172a);
+}
+
+#intro h1 {
+font-size: 50px;
+color: #22c55e;
+margin-bottom: 20px;
+}
+
+#intro p {
+max-width: 600px;
+line-height: 1.6;
+}
+
+/* Button */
+.button {
+display: inline-block;
+margin-top: 20px;
+padding: 12px 25px;
+background: #22c55e;
+color: #000;
+text-decoration: none;
+border-radius: 8px;
+transition: 0.3s;
+}
+
+.button:hover {
+background: #16a34a;
+transform: scale(1.05);
+}
+
+/* Projects */
+#one {
+background: #020617;
+}
+
+.project {
+display: flex;
+align-items: center;
+margin-bottom: 40px;
+background: #0f172a;
+border-radius: 12px;
+overflow: hidden;
+transition: 0.3s;
+}
+
+.project:hover {
+transform: translateY(-10px);
+box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.project img {
+width: 300px;
+height: 200px;
+object-fit: cover;
+}
+
+.project-content {
+padding: 20px;
+}
+
+/* Skills */
+#two {
+background: #0f172a;
+}
+
+.skills {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 20px;
+}
+
+.skill {
+background: #020617;
+padding: 20px;
+border-radius: 10px;
+transition: 0.3s;
+}
+
+.skill:hover {
+background: #1e293b;
+transform: scale(1.05);
+}
+
+/* Contact */
+#three {
+background: #020617;
+}
+
+.contact a {
+color: #22c55e;
+text-decoration: none;
+}
+
+/* Footer */
+footer {
+text-align: center;
+padding: 20px;
+background: #020617;
+color: #94a3b8;
+}
+
+/* Responsive */
+@media(max-width: 768px){
+#sidebar {
+display: none;
+}
+
+#wrapper {
+margin-left: 0;
+}
+
+.project {
+flex-direction: column;
+}
+
+.project img {
+width: 100%;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div id="sidebar">
+<ul>
+<li><a href="#intro">Home</a></li>
+<li><a href="#two">Skills</a></li>
+<li><a href="#one">Projects</a></li>
+<li><a href="#three">Contact</a></li>
+</ul>
+</div>
+
+<div id="wrapper">
+
+<!-- Intro -->
+<section id="intro">
+<div>
+<h1>Mohamed Salah</h1>
+<p>
+Junior Data Analyst specialized in Excel, SQL, and Power BI.
+I transform raw data into actionable insights and dashboards.
+</p>
+<a href="#two" class="button">View My Skills</a>
+</div>
+</section>
+
+<!-- Skills (اتنقلت فوق) -->
+<section id="two">
+<h2>My Skills</h2>
+
+<div class="skills">
+
+<div class="skill">
+<h3>Excel</h3>
+<p>Data cleaning & analysis</p>
+</div>
+
+<div class="skill">
+<h3>SQL</h3>
+<p>Queries & databases</p>
+</div>
+
+<div class="skill">
+<h3>Power BI</h3>
+<p>Dashboards & KPIs</p>
+</div>
+
+<div class="skill">
+<h3>Visualization</h3>
+<p>Charts & insights</p>
+</div>
+
+<div class="skill">
+<h3>Data Cleaning</h3>
+<p>Prepare datasets</p>
+</div>
+
+<div class="skill">
+<h3>Analysis</h3>
+<p>Business insights</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Projects -->
+<section id="one">
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+<div class="project-content">
+<h2>Excel Sales Analysis</h2>
+<p>Data cleaning, pivot tables, and sales trend analysis.</p>
+<a href="#" class="button">View Project</a>
+</div>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c">
+<div class="project-content">
+<h2>SQL E-commerce Analysis</h2>
+<p>Advanced SQL queries, joins, and business insights.</p>
+<a href="#" class="button">View Project</a>
+</div>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1553877522-43269d4ea984">
+<div class="project-content">
+<h2>Power BI Dashboard</h2>
+<p>Interactive dashboards with KPIs and performance tracking.</p>
+<a href="#" class="button">View Project</a>
+</div>
+</div>
+
+</section>
+
+<!-- Contact -->
+<section id="three">
+<h2>Contact Me</h2>
+
+<p>Email: <a href="#">mohamed@email.com</a></p>
+<p>Location: Cairo, Egypt</p>
+
+</section>
+
+</div>
+
+<!-- Footer -->
+<footer>
+<p>© 2026 Mohamed Salah | Data Analyst</p>
+</footer>
+
+</body>
+</html>
